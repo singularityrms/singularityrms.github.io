@@ -188,7 +188,8 @@ article p{font-size:13px}
 <section class="group" id="bio">
 <header><h3><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M7 2C7 16 25 16 25 30M25 2C25 16 7 16 7 30M8 6H24M11 11H21M11 21H21M8 26H24"/></svg>AI4Bio</h3>
 </header>
-<article class="nofig">
+<article>
+<button class="thumb" aria-haspopup="dialog" data-link="https://openreview.net/pdf?id=iDT8UhdSkV" data-ref="DET-JEPA"><img alt="DET-JEPA framework overview" src="/images/single-cell-jepa.png"></button>
 <div><div class="venue">ICLR<time>2027</time></div>
 <div lang="en"><h4><a href="https://openreview.net/forum?id=iDT8UhdSkV">Balancing Invariance and Information Preservation in Single-Cell JEPA</a></h4>
 <p><a class="paper-author" href="https://openreview.net/profile?id=~Minsi_Ren1"><strong>Minsi Ren</strong></a><sup>1</sup>,
